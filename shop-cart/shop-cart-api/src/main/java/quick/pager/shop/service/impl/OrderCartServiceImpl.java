@@ -28,6 +28,7 @@ public class OrderCartServiceImpl implements OrderCartService {
 
         orderCarts.forEach(item -> {
             OrderCart orderCart = new OrderCart();
+            11111111111111
             orderCart.setUserId(request.getUserId());
             orderCart.setSellerId(request.getSellerId());
             orderCart.setSkuId(item.getSkuId());
